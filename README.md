@@ -8,7 +8,8 @@
 | 맥 (애플 칩, M1 이후) | [Dynamis-mac-arm64.dmg](https://github.com/sioninzion/dynamis-desktop/releases/latest/download/Dynamis-mac-arm64.dmg) |
 | 맥 (인텔) | [Dynamis-mac-x64.dmg](https://github.com/sioninzion/dynamis-desktop/releases/latest/download/Dynamis-mac-x64.dmg) |
 
-처음 열 때 경고가 나오면
+맥은 받은 파일을 열고 Dynamis를 `응용 프로그램` 폴더로 옮긴 뒤 켭니다.
 
-- 윈도우: `추가 정보` → `실행`
-- 맥: 한 번 열어 본 뒤 `시스템 설정` → `개인정보 보호 및 보안` → `그래도 열기`
+윈도우에서 처음 설치할 때 경고가 나오면 `추가 정보` → `실행`을 누릅니다.
+
+새 버전은 프로그램이 스스로 받아서 닫을 때 설치합니다.
